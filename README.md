@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=PRIYANK%20GARALA&fontSize=58&fontColor=00f5d4&animation=twinkling&fontAlignY=38&desc=%3C%20build.%20ship.%20contribute.%20repeat.%20%2F%3E&descAlignY=60&descSize=20&descColor=f15bb5" width="100%" alt="header"/>
+  <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1400&h=320&q=80" width="100%" alt="Neon city at night banner"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=46&duration=3500&pause=1500&color=00F5D4&center=true&vCenter=true&width=900&height=90&lines=PRIYANK+GARALA;%3C+build.+ship.+contribute.+%2F%3E" alt="Priyank Garala"/>
 </p>
 
 <p align="center">
@@ -39,10 +43,10 @@ priyank@portfolio:~$ _
 <table>
 <tr>
 <td width="50%" align="center">
-  <a href="https://github.com/makeplane/plane/pull/10375"><img src="https://capsule-render.vercel.app/api?type=rounded&height=210&section=header&fontAlign=50&fontAlignY=38&descAlignY=62&fontColor=ffffff&descSize=15&fontSize=28&color=gradient&customColorList=0,2,12&animation=fadeIn&text=%2310375%20API%20Token%20Actors&desc=Tokens%20now%20represent%20distinct%20actors%2C%20attributing%20automated%20actions%20independently%20of%20their%20owners" width="100%" alt="Plane PR 10375: API Token Actor Identities"/></a>
+  <a href="https://github.com/makeplane/plane/pull/10375"><img src="https://opengraph.githubassets.com/1/makeplane/plane/pull/10375" width="100%" alt="Plane PR 10375: API Token Actor Identities"/></a>
 </td>
 <td width="50%" align="center">
-  <a href="https://github.com/makeplane/plane/pull/10361"><img src="https://capsule-render.vercel.app/api?type=rounded&height=210&section=header&fontAlign=50&fontAlignY=38&descAlignY=62&fontColor=ffffff&descSize=15&fontSize=28&color=gradient&customColorList=6,11,20&animation=twinkling&text=%2310361%20Spanish%20Localization&desc=UI%20translations%20updated%20from%20formal%20%22usted%22%20to%20informal%20%22t%C3%BA%22%20across%20app%20messages" width="100%" alt="Plane PR 10361: Spanish Localization"/></a>
+  <a href="https://github.com/makeplane/plane/pull/10361"><img src="https://opengraph.githubassets.com/1/makeplane/plane/pull/10361" width="100%" alt="Plane PR 10361: Spanish Localization"/></a>
 </td>
 </tr>
 </table>
@@ -142,5 +146,6 @@ timeline
 
 ---
 
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer" width="100%" alt="footer"/>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=F15BB5&center=true&vCenter=true&width=620&lines=Open+to+internships+%26+full-time+roles+%F0%9F%9A%80;git+commit+-m+%22let's+build+together%22" alt="footer"/>
+</p>
