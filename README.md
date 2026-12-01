@@ -39,10 +39,10 @@ priyank@portfolio:~$ _
 <table>
 <tr>
 <td width="50%" align="center">
-  <a href="https://github.com/makeplane/plane/pull/10375"><img src="./assets/pr-10375.svg" width="100%" alt="Plane PR 10375: API Token Actor Identities"/></a>
+  <a href="https://github.com/makeplane/plane/pull/10375"><img src="https://capsule-render.vercel.app/api?type=rounded&height=210&section=header&fontAlign=50&fontAlignY=38&descAlignY=62&fontColor=ffffff&descSize=15&fontSize=28&color=gradient&customColorList=0,2,12&animation=fadeIn&text=%2310375%20API%20Token%20Actors&desc=Tokens%20now%20represent%20distinct%20actors%2C%20attributing%20automated%20actions%20independently%20of%20their%20owners" width="100%" alt="Plane PR 10375: API Token Actor Identities"/></a>
 </td>
 <td width="50%" align="center">
-  <a href="https://github.com/makeplane/plane/pull/10361"><img src="./assets/pr-10361.svg" width="100%" alt="Plane PR 10361: Spanish Localization"/></a>
+  <a href="https://github.com/makeplane/plane/pull/10361"><img src="https://capsule-render.vercel.app/api?type=rounded&height=210&section=header&fontAlign=50&fontAlignY=38&descAlignY=62&fontColor=ffffff&descSize=15&fontSize=28&color=gradient&customColorList=6,11,20&animation=twinkling&text=%2310361%20Spanish%20Localization&desc=UI%20translations%20updated%20from%20formal%20%22usted%22%20to%20informal%20%22t%C3%BA%22%20across%20app%20messages" width="100%" alt="Plane PR 10361: Spanish Localization"/></a>
 </td>
 </tr>
 </table>
@@ -141,5 +141,9 @@ timeline
 </p>
 
 ---
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=F15BB5&center=true&vCenter=true&width=620&lines=Open+to+internships+%26+full-time+roles+%F0%9F%9A%80;git+commit+-m+%22let's+build+together%22" alt="footer"/>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer" width="100%" alt="footer"/>
