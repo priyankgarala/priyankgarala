@@ -19,24 +19,6 @@
 
 ---
 
-## ⚡ Terminal Intro
-
-```bash
-priyank@portfolio:~$ cat about.txt
-
-  Name       : Priyank Garala
-  Role       : Frontend Developer Intern @ DeftBOX Solutions
-  Education  : B.Tech CSE, CHARUSAT (2022 – 2026) · CGPA 7.44
-  Superpower : Turning slow O(N) scans into O(1) lookups
-  Currently  : React · TanStack Query · RBAC · Real-time apps
-  Contribute : Plane (open source)
-  Compete    : LeetCode 1684 · Codeforces Pupil · CodeChef 2★
-  Reach me   : priyankgarala123@gmail.com
-
-priyank@portfolio:~$ _
-```
-
----
 
 ## 📌 Open Source Contributions
 
