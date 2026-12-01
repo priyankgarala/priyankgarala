@@ -142,8 +142,5 @@ timeline
 
 ---
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=F15BB5&center=true&vCenter=true&width=620&lines=Open+to+internships+%26+full-time+roles+%F0%9F%9A%80;git+commit+-m+%22let's+build+together%22" alt="footer"/>
-</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=120&section=footer" width="100%" alt="footer"/>
